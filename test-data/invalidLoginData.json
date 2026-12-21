@@ -1,0 +1,22 @@
+[
+    {
+        "scenario":"Invalid email and Invalid Password",
+        "email":"anything@gmail.com",
+        "password":"123"
+    },
+    {
+        "scenario":"Valid email and Invalid Password",
+        "email":"xyz1@gmail.com",
+        "password":"lkj"  
+    },
+    {
+        "scenario":"Invalid email and Valid Password",
+        "email":"anything@gmail.com",
+        "password":"123456"
+    },
+    {
+        "scenario":"Blank email and Blank Password",
+        "email":"",
+        "password":""
+    }
+]
